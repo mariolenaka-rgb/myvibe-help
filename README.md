@@ -1,7 +1,7 @@
-# MyVibe — Red Social Musical
+# MyVibe, red social musical
 
-Aplicación móvil y web para compartir tu canción del día, conectar con gente cercana con tus mismos gustos musicales y competir en duelos musicales.
+Web de ayuda, términos y privacidad de la app MyVibe: compartir tu canción del día, descubrir música en Señal y encontrar gente cerca con tus mismos gustos.
 
 **Web:** https://myvibe-help.vercel.app
 
-© 2026 Mario Blanco Alcalá — Todos los derechos reservados.
+© 2026 Mario Blanco Alcalá. Todos los derechos reservados.
