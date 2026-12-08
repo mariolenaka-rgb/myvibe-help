@@ -308,10 +308,11 @@
         { icon:'pulse', accent:'red', h: 'Gran afinidad en el Radar', p: 'Cuando alguien cerca tiene un gusto muy parecido al tuyo, su tarjeta se ilumina en rojo, palpita y el móvil vibra. Al tocarla ves qué artistas tenéis en común.' },
         { icon:'trendArrow', h: 'Trending premia lo que arranca', p: 'Cuenta los vibes de toda la comunidad de las últimas 48 horas. Sube más rápido la canción que mucha gente empieza a poner de repente que la que lleva días sonando. Puedes verlo para todo MyVibe o solo cerca de ti.' },
         { icon:'chat', h: 'Mándame canciones', p: 'Al publicar tu vibe puedes marcar «Mándame canciones» y avisamos a tus amigos y a tu tribu para que te pasen música. Como mucho, una vez por semana.' },
+        { icon:'star', accent:'gold', h: 'Formato de la semana', p: 'Cada lunes, un tema nuevo para responder con canciones, como «Antes vs Ahora». Eliges tus canciones y un estilo, y te hacemos una imagen para tus historias. La imagen no lleva sonido: la música se la pones tú en TikTok o Instagram. Tus amigos ven lo que has puesto.' },
         { icon:'camera', h: 'Selfies guardadas', p: 'Las selfies que envías y recibes quedan en ID → Guardados → Selfies, y puedes borrarlas cuando quieras.' }
       ],
       pantallas: [
-        { key: 'inicio', titulo: 'Pantalla Inicio', intro: '¿Qué encontrarás aquí? Tu vibe del día y el feed con las canciones de tus amigos y de la comunidad.', grupos: [ { tiles: [
+        { key: 'inicio', titulo: 'Pantalla Inicio', intro: '¿Qué encontrarás aquí? Tu vibe del día y el feed con las canciones de tus amigos. Los vibes de quien no es tu amigo no salen aquí.', grupos: [ { tiles: [
           { icon:'note', h:'Publica tu vibe', p:'La canción que suena ahora. Una por la mañana y otra por la tarde-noche.' },
           { icon:'pulse', accent:'red', h:'Elige tu pulso', p:'Antes de publicar eliges qué música te pide el cuerpo. Sin eso no se puede lanzar el vibe.' },
           { icon:'chat', h:'Mándame canciones', p:'Marca la casilla al publicar y tus amigos y tu tribu reciben un aviso para mandarte música. Una vez por semana como mucho.' },
@@ -326,6 +327,7 @@
           { icon:'clock', h:'Diario musical', p:'Tu mes en colores según la música que te pidió el cuerpo cada día. Solo lo ves tú.' },
           { icon:'bell', h:'Recordatorio de las 20:00', p:'Si a las 20:00 (hora de España) aún no has publicado tu vibe de la tarde, te mandamos un aviso.' },
           { icon:'gift', accent:'gold', h:'Cápsula del Viernes', p:'Cada viernes a las 18:00 se abre con tu canción de la semana y los colegas con los que has coincidido sin poneros de acuerdo.' },
+          { icon:'star', accent:'gold', h:'Formato de la semana', p:'Después de publicar tu vibe aparece el tema de la semana. Respondes con 1 a 3 canciones, eliges un estilo y compartes la imagen. Puedes cambiar o borrar tu respuesta mientras dure el formato, y ver la de tus amigos.' },
           { icon:'pulse', accent:'red', h:'Sintonía', p:'Si un amigo y tú publicáis la misma canción el mismo día sin hablarlo, os avisamos a los dos con una animación especial.' }
         ] } ] },
         { key: 'radar', titulo: 'Pantalla Radar', intro: '¿Qué encontrarás aquí? Gente de MyVibe que está cerca de ti ahora mismo. Solo para mayores de 18 y si tú lo activas.', grupos: [ { tiles: [
@@ -334,18 +336,19 @@
           { icon:'friendAdd', h:'Enviar amistad', p:'Solicitud con mensaje, directo desde su tarjeta.' },
           { icon:'refresh', h:'Actualizar', p:'Pulsa el icono de radar para buscar de nuevo.' },
           { icon:'clock', h:'Ventana de 30 min', p:'Solo ves a quien ha usado la app en la última media hora.' },
-          { icon:'pin', h:'Tu ubicación, tu decisión', p:'Solo se comparte si la aceptas. Eliges quién te ve y puedes dejar de compartirla en Preferencias.' },
+          { icon:'pin', h:'Tu ubicación, tu decisión', p:'Solo se comparte si la aceptas. Al empezar solo te ve quien tiene mucha afinidad musical contigo; puedes cambiar quién te ve y dejar de compartirla en Preferencias.' },
           { icon:'globe', accent:'gold', h:'Distancia: de 5 km a todo el mundo', p:'«Cerca de ti» (5 km) y 50 km, gratis. Desde 100 km será VIBE PRO; durante la beta, gratis.', stat:'5 km → todo el mundo', full:true }
         ] } ] },
         { key: 'tribu', titulo: 'Pantalla Tribu', intro: '¿Qué encontrarás aquí? Tus grupos musicales y tu lista de amigos con chat.', grupos: [
           { nombre:'Tribus', tiles: [
-            { icon:'house', h:'Crea tu tribu', p:'Pública (entra quien quiera) o privada (con código). Gratis: hasta 2 tribus creadas y 10 miembros por tribu; con VIBE PRO, más.' },
-            { icon:'key', h:'Invita por código', p:'Compártelo desde la tribu o mándalo por chat; se unen con un botón.' },
+            { icon:'house', h:'Crea tu tribu', p:'Privada (por defecto: no sale en ninguna lista y solo se entra con código) o pública (sale en la lista). En las dos, tú aceptas a cada persona. Gratis: hasta 2 tribus creadas y 10 miembros por tribu; con VIBE PRO, más.' },
+            { icon:'key', h:'Invita por código', p:'Compártelo desde la tribu o mándalo por chat. Quien lo usa te pide entrar y tú le aceptas.' },
             { icon:'tag', h:'Elige categoría', p:'General, Anime & Manga, Gaming o Musicales.' },
             { icon:'wall', h:'El muro de la tribu', p:'Compartís canciones, comentáis y veis qué suena en el grupo.' },
-            { icon:'search', h:'Busca tribus públicas', p:'Por nombre, o filtrando por categoría.' }
+            { icon:'search', h:'Busca tribus públicas', p:'Por nombre o categoría. Ves el nombre, la zona y cuántos son; quiénes son y lo que publican, solo los miembros.' }
           ] },
           { nombre:'Amigos', tiles: [
+            { icon:'friendAdd', h:'Añadir amigo', p:'Con su nick completo y exacto, o con el código QR de la pestaña ID. No hay lista de usuarios: solo te encuentra quien sabe tu nick.' },
             { icon:'chat', h:'Chat directo', p:'Con cada amigo, uno a uno.' },
             { icon:'chatDot', h:'Aviso de mensajes', p:'Punto rojo en su avatar si hay algo nuevo.' },
             { icon:'note', h:'Mándale una canción', p:'Le llega a su apartado ID → Guardados → De tus amigos.' }
@@ -375,6 +378,7 @@
           ] },
           { nombre:'Ajustes', tiles: [
             { icon:'bell', h:'Notificaciones', p:'Actívalas o siléncialas cuando quieras.' },
+            { icon:'eyeOff', h:'Mi nick en las tarjetas', p:'Decide si tu nick sale en las imágenes del formato de la semana. Si tienes 16 o 17 años, empieza desactivado.' },
             { icon:'eyeOff', h:'Canciones ocultas', p:'Gestiona lo que has quitado de tu feed.' },
             { icon:'idsong', h:'Identificar canciones', p:'Accesos directos a Shazam, SoundHound, Google Sound y Musixmatch, por si suena algo que no reconoces.' },
             { icon:'gift', h:'Novedades', p:'Lo que trae cada versión de la app.' },
@@ -395,6 +399,8 @@
       faq: [
         { h: '¿Cómo entro en MyVibe?', p: 'No hace falta correo ni contraseña. Al abrir la app se crea tu cuenta de forma anónima. La primera vez eliges tu nick y pones tu fecha de nacimiento, porque MyVibe es para mayores de 16 años.' },
         { h: '¿Por qué solo suenan 30 segundos?', p: 'Los fragmentos de 30 segundos los da Apple Music y solo suenan en Señal. Para oír la canción entera, toca «Escuchar en…» y se abre en tu plataforma.' },
+        { h: '¿Por qué la tarjeta del formato no tiene música?', p: 'MyVibe no puede poner canciones de otros en una imagen o un vídeo. La tarjeta lleva el título y el artista como texto; cuando la subes a TikTok o a Instagram, añades allí la canción con la música de esa red social.' },
+        { h: '¿Quién puede ver mis vibes y mi perfil?', p: 'Tus amigos y la gente de tus tribus. Nadie puede ver una lista de usuarios ni buscarte por parte del nick: para añadirte tienen que saber tu nick exacto o escanear tu código QR. En el Radar solo te ve quien está cerca, si tú lo activas.' },
         { h: '¿Qué es el modo menor?', p: 'Si tienes 16 o 17 años, la app lo activa sola: no hay Radar, selfies ni rachas, tus vibes no muestran tu ciudad y no se usa tu ubicación. Además, solo puedes conectar, chatear y estar en tribus con otros menores.' },
         { h: '¿Por qué no me llegan las notificaciones?', p: 'Revisa que le has dado permiso de notificaciones a MyVibe en los ajustes de tu móvil, y que están activadas dentro de la app (pestaña ID → Ajustes).' },
         { h: '¿Puedo cambiar mi nick?', p: 'Sí. En tu perfil (pestaña ID) toca tu nombre de usuario y elige otro.' },
@@ -441,10 +447,11 @@
         { icon:'pulse', accent:'red', h: 'High affinity on the Radar', p: 'When someone nearby has a taste very close to yours, their card lights up red, pulses and your phone vibrates. Tap it to see which artists you share.' },
         { icon:'trendArrow', h: 'Trending rewards what takes off', p: 'It counts the whole community\'s vibes from the last 48 hours. A song that suddenly gets played by lots of people climbs faster than one that has been around for days. You can see it for all of MyVibe or just near you.' },
         { icon:'chat', h: 'Send me songs', p: 'When you post your vibe you can tick “Send me songs” and we let your friends and your tribe know, so they pass you some music. At most once a week.' },
+        { icon:'star', accent:'gold', h: 'Weekly format', p: 'Every Monday, a new theme to answer with songs, like “Before vs Now”. Pick your songs and a style and we make an image for your stories. The image has no sound: you add the music yourself on TikTok or Instagram. Your friends see what you posted.' },
         { icon:'camera', h: 'Saved selfies', p: 'The selfies you send and receive stay in ID → Saved → Selfies, and you can delete them whenever you want.' }
       ],
       pantallas: [
-        { key: 'inicio', titulo: 'Home Screen', intro: 'What will you find here? Your vibe of the day and the feed with songs from your friends and the community.', grupos: [ { tiles: [
+        { key: 'inicio', titulo: 'Home Screen', intro: 'What will you find here? Your vibe of the day and the feed with songs from your friends. Vibes from people who aren\'t your friends don\'t appear here.', grupos: [ { tiles: [
           { icon:'note', h:'Post your vibe', p:'The song playing right now. One in the morning and another in the afternoon-evening.' },
           { icon:'pulse', accent:'red', h:'Pick your pulse', p:'Before posting you choose the music your body asks for. Without it you can\'t post your vibe.' },
           { icon:'chat', h:'Send me songs', p:'Tick the box when posting and your friends and tribe get a notice to send you music. Once a week at most.' },
@@ -459,6 +466,7 @@
           { icon:'clock', h:'Music diary', p:'Your month in colours, based on the music your body asked for each day. Only you can see it.' },
           { icon:'bell', h:'8 pm reminder', p:'If by 20:00 (Spanish time) you haven\'t posted your afternoon vibe yet, we send you a notice.' },
           { icon:'gift', accent:'gold', h:'Friday Capsule', p:'Every Friday at 18:00 it opens with your song of the week and the friends you matched with without planning it.' },
+          { icon:'star', accent:'gold', h:'Weekly format', p:'After posting your vibe you see the theme of the week. Answer with 1 to 3 songs, pick a style and share the image. You can change or delete your answer while the format lasts, and see your friends’ answers.' },
           { icon:'pulse', accent:'red', h:'In sync', p:'If you and a friend post the same song on the same day without talking about it, we let you both know with a special animation.' }
         ] } ] },
         { key: 'radar', titulo: 'Radar Screen', intro: 'What will you find here? MyVibe people who are near you right now. 18+ only, and only if you turn it on.', grupos: [ { tiles: [
@@ -467,18 +475,19 @@
           { icon:'friendAdd', h:'Send a friend request', p:'A request with a message, straight from their card.' },
           { icon:'refresh', h:'Refresh', p:'Tap the radar icon to search again.' },
           { icon:'clock', h:'30-minute window', p:'You only see people who used the app in the last half hour.' },
-          { icon:'pin', h:'Your location, your choice', p:'It is only shared if you accept it. You choose who sees you and can stop sharing it in Preferencias.' },
+          { icon:'pin', h:'Your location, your choice', p:'It is only shared if you accept it. At first only people with high music affinity see you; you can change who sees you and stop sharing it in Preferencias.' },
           { icon:'globe', accent:'gold', h:'Distance: from 5 km to the whole world', p:'“Near you” (5 km) and 50 km, free. From 100 km it will be VIBE PRO; free during the beta.', stat:'5 km → whole world', full:true }
         ] } ] },
         { key: 'tribu', titulo: 'Tribe Screen', intro: 'What will you find here? Your music groups and your friends list with chat.', grupos: [
           { nombre:'Tribes', tiles: [
-            { icon:'house', h:'Create your tribe', p:'Public (anyone can join) or private (with a code). Free: up to 2 tribes created and 10 members per tribe; more with VIBE PRO.' },
-            { icon:'key', h:'Invite by code', p:'Share it from the tribe or send it by chat; they join with one tap.' },
+            { icon:'house', h:'Create your tribe', p:'Private (by default: it isn\'t listed anywhere and people join only with the code) or public (it appears in the list). Either way, you approve each person. Free: up to 2 tribes created and 10 members per tribe; more with VIBE PRO.' },
+            { icon:'key', h:'Invite by code', p:'Share it from the tribe or send it by chat. Whoever uses it asks to join and you approve them.' },
             { icon:'tag', h:'Pick a category', p:'General, Anime & Manga, Gaming or Musicals.' },
             { icon:'wall', h:'The tribe wall', p:'Share songs, comment and see what\'s playing in the group.' },
-            { icon:'search', h:'Find public tribes', p:'By name, or filtering by category.' }
+            { icon:'search', h:'Find public tribes', p:'By name or category. You see the name, area and how many members; who they are and what they post, only members see.' }
           ] },
           { nombre:'Friends', tiles: [
+            { icon:'friendAdd', h:'Add a friend', p:'With their full, exact nick, or with the QR code in the ID tab. There is no user list: only people who know your nick can find you.' },
             { icon:'chat', h:'Direct chat', p:'With each friend, one to one.' },
             { icon:'chatDot', h:'Message alerts', p:'A red dot on their avatar when there\'s something new.' },
             { icon:'note', h:'Send them a song', p:'It goes to their ID → Saved → From your friends.' }
@@ -508,6 +517,7 @@
           ] },
           { nombre:'Settings', tiles: [
             { icon:'bell', h:'Notifications', p:'Turn them on or mute them whenever you like.' },
+            { icon:'eyeOff', h:'My nick on cards', p:'Choose whether your nick appears on the weekly format images. If you are 16 or 17, it starts turned off.' },
             { icon:'eyeOff', h:'Hidden songs', p:'Manage what you\'ve removed from your feed.' },
             { icon:'idsong', h:'Identify songs', p:'Shortcuts to Shazam, SoundHound, Google Sound and Musixmatch, in case something plays that you don\'t recognise.' },
             { icon:'gift', h:'What\'s new', p:'What each version of the app brings.' },
@@ -528,6 +538,8 @@
       faq: [
         { h: 'How do I sign in?', p: 'You don\'t need an email or a password. Your account is created anonymously when you open the app. The first time you pick your nick and enter your date of birth, because MyVibe is for people aged 16 and over.' },
         { h: 'Why do only 30 seconds play?', p: 'The 30-second previews come from Apple Music and only play in Signal. To hear the whole song, tap “Listen on…” and it opens on your platform.' },
+        { h: 'Why does the format card have no music?', p: 'MyVibe cannot put other people’s songs in an image or video. The card shows the title and artist as text; when you post it on TikTok or Instagram, you add the song there with that app’s music.' },
+        { h: 'Who can see my vibes and profile?', p: 'Your friends and people in your tribes. Nobody can see a list of users or find you by part of your nick: to add you they need your exact nick or your QR code. On the Radar only people nearby see you, if you turn it on.' },
         { h: 'What is minor mode?', p: 'If you are 16 or 17, the app turns it on by itself: no Radar, selfies or streaks, your vibes don\'t show your city and your location isn\'t used. You can also only connect, chat and join tribes with other minors.' },
         { h: "Why aren't notifications arriving?", p: 'Check that MyVibe has notification permission in your phone settings, and that they\'re enabled inside the app (ID tab → Settings).' },
         { h: 'Can I change my nick?', p: 'Yes. In your profile (ID tab) tap your username and choose another one.' },
