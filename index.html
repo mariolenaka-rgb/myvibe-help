@@ -299,12 +299,12 @@
         { key: 'senal', icon: 'senal', h: 'SEÑAL', p: 'Canciones sin fin: deslizas y escuchas 30 segundos de cada una, cortesía de Apple Music. Reaccionas y Señal aprende lo que te gusta. Un mismo grupo no se repite hasta pasadas 30 canciones, para que no te canses.', tag: 'pestaña Señal' },
         { key: 'pulse', icon: 'pulse', h: 'PULSO', p: 'Al publicar tu vibe eliges qué música te pide el cuerpo: con subidón, para fluir, modo baladas o para el día a día. Tus amigos ven el icono junto a tu canción. En tu Diario musical ves el mes en colores, y eso solo lo ves tú.', tag: 'al publicar tu vibe' },
         { key: 'radar', icon: 'radarIcon', h: 'RADAR DE AFINIDAD', p: 'Ves quién usa MyVibe cerca de ti y cuánto se parece su música a la tuya. Si la afinidad es muy alta, su tarjeta se pone roja y el móvil vibra. Solo si tú lo activas y tienes 18 años o más.', tag: 'pestaña Radar' },
-        { key: 'camera', icon: 'camera', h: 'SELFIE CON CANCIÓN', p: 'Te haces una foto con la cámara de delante o la de detrás y le pones una canción como pegatina. Se la mandas a tus amigos o a gente de tu tribu, y la abren en su plataforma con «Escuchar en…». La foto no lleva sonido. Si te arrepientes, la borras para ti y para quien la recibió. Solo para mayores de 18.', tag: 'pestaña ID' },
+        { key: 'camera', icon: 'camera', h: 'SELFIE CON CANCIÓN', p: 'Te haces una foto con la cámara de delante o la de detrás y le pones una canción como pegatina. Se la mandas a tus amigos o a gente de tu tribu, y la abren con «Escucharla entera». La foto no lleva sonido. Si te arrepientes, la borras para ti y para quien la recibió. Solo para mayores de 18.', tag: 'pestaña ID' },
         { key: 'sintonia', icon: 'gift', h: 'SINTONÍA Y CÁPSULA DEL VIERNES', p: 'Si un amigo y tú ponéis la misma canción el mismo día sin hablarlo, os avisamos a los dos. Y cada viernes a las 18:00 se abre tu cápsula con la canción de tu semana y las coincidencias con tus colegas.', tag: 'pestaña Inicio' }
       ],
       items: [
         { icon:'senal', h: 'Señal a tu manera: General, Tribu, Personal o Favoritas', p: 'General es el feed de siempre. Tribu, lo que ha sonado en tus tribus. Personal, tu propio historial de la semana, del mes o de siempre. Favoritas, las canciones que marcaste como Temazo o Me destroza.' },
-        { icon:'globe', h: 'Cada uno con su plataforma', p: 'Tú usas Spotify y tu colega Apple Music, Amazon Music o YouTube. Da igual: cada canción lleva un botón «Escuchar en…» que la abre en la plataforma que cada uno eligió en Ajustes. Los fragmentos de 30 segundos solo suenan en Señal.' },
+        { icon:'globe', h: 'Cada uno con su plataforma', p: 'Tú usas Spotify y tu colega Apple Music, Amazon Music o YouTube. Da igual: cada canción tiene un play con 30 segundos de Apple y, al lado, «Escucharla entera», que la abre en Apple Music, Spotify, Amazon Music o YouTube.' },
         { icon:'pulse', accent:'red', h: 'Gran afinidad en el Radar', p: 'Cuando alguien cerca tiene un gusto muy parecido al tuyo, su tarjeta se ilumina en rojo, palpita y el móvil vibra. Al tocarla ves qué artistas tenéis en común.' },
         { icon:'trendArrow', h: 'Trending premia lo que arranca', p: 'Cuenta los vibes de toda la comunidad de las últimas 48 horas. Sube más rápido la canción que mucha gente empieza a poner de repente que la que lleva días sonando. Puedes verlo para todo MyVibe o solo cerca de ti.' },
         { icon:'chat', h: 'Mándame canciones', p: 'Al publicar tu vibe puedes marcar «Mándame canciones» y avisamos a tus amigos y a tu tribu para que te pasen música. Como mucho, una vez por semana.' },
@@ -320,7 +320,9 @@
           { icon:'heart', h:'Reacciona', p:'Temazo, Descubrimiento, Meh, No es lo mío o Guardar.' },
           { icon:'chat', h:'Comenta', p:'En cualquier vibe del feed.' },
           { icon:'search', h:'Busca tu canción', p:'Con el buscador de iTunes, desde la propia app.' },
-          { icon:'link', h:'Escúchala en tu plataforma', p:'Cada canción lleva «Escuchar en…» y se abre en tu plataforma de música. Los fragmentos de 30 segundos solo suenan en Señal.' },
+          { icon:'note', h:'Dale al play', p:'Cada vibe tiene un play con 30 segundos de la canción, cortesía de Apple, y el enlace «Escuchar en Apple Music».' },
+          { icon:'clock', h:'Elige desde dónde suena', p:'Al publicar tu vibe, mueve el tirador de la onda para elegir el segundo en que empieza. Tus amigos lo oyen desde ahí hasta el final del fragmento.' },
+          { icon:'link', h:'Escucharla entera', p:'Toca «Escucharla entera» y elige dónde: Apple Music, Spotify, Amazon Music o YouTube.' },
           { icon:'arrowRight', h:'Modo deslizar', p:'En «Top vibes hoy» pasas los vibes del día de uno en uno. Desde ahí también puedes denunciar.' },
           { icon:'collapse', h:'Vibes anteriores', p:'Debajo del feed de hoy están los de ayer y anteayer, plegados.' },
           { icon:'star', accent:'gold', h:'Tu semana en MyVibe', p:'Tus vibes de los últimos 7 días, los días que has estado activo, tu artista de la semana y tu racha.' },
@@ -351,12 +353,13 @@
             { icon:'friendAdd', h:'Añadir amigo', p:'Con su nick completo y exacto, o con el código QR de la pestaña ID. No hay lista de usuarios: solo te encuentra quien sabe tu nick.' },
             { icon:'chat', h:'Chat directo', p:'Con cada amigo, uno a uno.' },
             { icon:'chatDot', h:'Aviso de mensajes', p:'Punto rojo en su avatar si hay algo nuevo.' },
-            { icon:'note', h:'Mándale una canción', p:'Le llega a su apartado ID → Guardados → De tus amigos.' }
+            { icon:'note', h:'Mándale una canción', p:'Eliges la canción y desde qué segundo empieza a sonar. Le llega a su apartado ID → Guardados → De tus amigos, con su play.' }
           ] }
         ] },
         { key: 'trending', titulo: 'Pantalla Trending', intro: '¿Qué encontrarás aquí? Las canciones que más están sonando en MyVibe ahora mismo.', grupos: [ { tiles: [
           { icon:'globe', h:'Modo Global', p:'Lo más puesto en toda la app: los vibes de todos en las últimas 48 horas.' },
           { icon:'pin', h:'Modo Local', p:'Solo lo que está sonando cerca de ti.' },
+          { icon:'note', h:'Escucha el ranking', p:'Cada canción tiene su play con 30 segundos de Apple. Mientras suena, ves el enlace a Apple Music y «Escucharla entera».' },
           { icon:'trendArrow', h:'Explosiva · Subiendo · Nueva', p:'Subió muchísimo y rápido / va por buen camino / acaba de entrar.' },
           { icon:'clock', h:'Historial', p:'Cómo han ido las canciones día a día.' },
           { icon:'rocket', h:'Empuja el ranking', p:'Publicar tu vibe cada día ayuda a subir canciones.', full:true }
@@ -366,7 +369,8 @@
             { icon:'rankup', h:'Sube de rango', p:'10 rangos, de Mudo a Leyenda. Publicar tu vibe, usar Señal y mantener la racha suma puntos.' },
             { icon:'camera', h:'Selfie con tu canción', p:'Foto, pegatina con la canción y a quién se la mandas. Solo para mayores de 18.' },
             { icon:'qr', h:'Comparte o escanea QR', p:'Enseña tu código o escanea el de otra persona para añadirla al instante. Tu código caduca a los 10 minutos.' },
-            { icon:'link', h:'Plataforma favorita', p:'Elige dónde se abren las canciones: Spotify, Apple Music, Amazon Music o YouTube. Se cambia en Ajustes y vale para toda la app.' },
+            { icon:'link', h:'Plataforma favorita', p:'La que usas para escuchar las canciones enteras: Apple Music, Spotify, Amazon Music o YouTube. Sale marcada en el menú «Escucharla entera». Se cambia en Ajustes.' },
+            { icon:'refresh', h:'Personaliza tu avatar', p:'Elige pelo, color, gafas y expresión. El dado «Probar otra cara» te cambia los ojos y la boca de golpe.' },
             { icon:'star', accent:'gold', h:'Avatares VIBE PRO', p:'Avatares exclusivos de estilo dark neon, por estilo musical.' },
             { icon:'card', accent:'gold', h:'Carta Musical (PRO)', p:'Tarjeta con tu rango, tus artistas y tu estilo musical, para compartir.' }
           ] },
@@ -398,7 +402,8 @@
       ],
       faq: [
         { h: '¿Cómo entro en MyVibe?', p: 'No hace falta correo ni contraseña. Al abrir la app se crea tu cuenta de forma anónima. La primera vez eliges tu nick y pones tu fecha de nacimiento, porque MyVibe es para mayores de 16 años.' },
-        { h: '¿Por qué solo suenan 30 segundos?', p: 'Los fragmentos de 30 segundos los da Apple Music y solo suenan en Señal. Para oír la canción entera, toca «Escuchar en…» y se abre en tu plataforma.' },
+        { h: '¿Por qué solo suenan 30 segundos?', p: 'Los fragmentos de 30 segundos los da Apple (iTunes) y suenan en los vibes, en Señal, en el buscador, en tus guardados y en las canciones que recibes, siempre con el enlace «Escuchar en Apple Music». Quien publica elige desde qué segundo empieza. Para oír la canción entera, toca «Escucharla entera» y elige tu plataforma.' },
+        { h: '¿Cómo funciona el Formato de la semana?', p: 'Cada lunes sale un tema nuevo (por ejemplo, «Mi canción del momento»). Lo ves en Inicio después de publicar tu vibe: toca «Hacer el mío», elige de 1 a 3 canciones y un estilo, y te hacemos una imagen para tus historias. Tus amigos ven tu respuesta y puedes cambiarla o borrarla mientras dure el formato.' },
         { h: '¿Por qué la tarjeta del formato no tiene música?', p: 'MyVibe no puede poner canciones de otros en una imagen o un vídeo. La tarjeta lleva el título y el artista como texto; cuando la subes a TikTok o a Instagram, añades allí la canción con la música de esa red social.' },
         { h: '¿Quién puede ver mis vibes y mi perfil?', p: 'Tus amigos y la gente de tus tribus. Nadie puede ver una lista de usuarios ni buscarte por parte del nick: para añadirte tienen que saber tu nick exacto o escanear tu código QR. En el Radar solo te ve quien está cerca, si tú lo activas.' },
         { h: '¿Qué es el modo menor?', p: 'Si tienes 16 o 17 años, la app lo activa sola: no hay Radar, selfies ni rachas, tus vibes no muestran tu ciudad y no se usa tu ubicación. Además, solo puedes conectar, chatear y estar en tribus con otros menores.' },
@@ -438,12 +443,12 @@
         { key: 'senal', icon: 'senal', h: 'SIGNAL', p: 'Endless songs: swipe and listen to 30 seconds of each one, courtesy of Apple Music. React, and Signal learns what you like. The same artist won\'t come back until 30 songs later, so it never gets repetitive.', tag: 'Signal tab' },
         { key: 'pulse', icon: 'pulse', h: 'PULSE', p: 'When you post your vibe you pick the music your body asks for: hyped, to flow, ballad mode or everyday. Your friends see the icon next to your song. In your Music diary you see the month in colours, and only you can see it.', tag: 'when posting your vibe' },
         { key: 'radar', icon: 'radarIcon', h: 'AFFINITY RADAR', p: 'See who is using MyVibe near you and how close their music is to yours. If the affinity is very high, their card turns red and your phone vibrates. Only if you turn it on and you are 18 or over.', tag: 'Radar tab' },
-        { key: 'camera', icon: 'camera', h: 'SELFIE WITH A SONG', p: 'Take a photo with the front or back camera and add a song as a sticker. Send it to your friends or to people in your tribe, and they open it on their platform with “Listen on…”. The photo has no sound. If you change your mind, you delete it for you and for whoever got it. 18+ only.', tag: 'ID tab' },
+        { key: 'camera', icon: 'camera', h: 'SELFIE WITH A SONG', p: 'Take a photo with the front or back camera and add a song as a sticker. Send it to your friends or to people in your tribe, and they open it with “Listen to the full song”. The photo has no sound. If you change your mind, you delete it for you and for whoever got it. 18+ only.', tag: 'ID tab' },
         { key: 'sintonia', icon: 'gift', h: 'IN SYNC AND FRIDAY CAPSULE', p: 'If a friend and you post the same song on the same day without talking about it, we tell you both. And every Friday at 18:00 your capsule opens with your song of the week and the matches with your friends.', tag: 'Home tab' }
       ],
       items: [
         { icon:'senal', h: 'Signal your way: General, Tribe, Personal or Favourites', p: 'General is the usual feed. Tribe, what has played in your tribes. Personal, your own history from the week, the month or all time. Favourites, the songs you marked as Temazo or Me destroza.' },
-        { icon:'globe', h: 'Everyone on their own platform', p: 'You use Spotify and your friend uses Apple Music, Amazon Music or YouTube. It doesn\'t matter: every song has a “Listen on…” button that opens it on the platform each person chose in Settings. The 30-second previews only play in Signal.' },
+        { icon:'globe', h: 'Everyone on their own platform', p: 'You use Spotify and your friend uses Apple Music, Amazon Music or YouTube. It doesn\'t matter: every song has a play button with 30 seconds from Apple and, next to it, “Listen to the full song”, which opens it on Apple Music, Spotify, Amazon Music or YouTube.' },
         { icon:'pulse', accent:'red', h: 'High affinity on the Radar', p: 'When someone nearby has a taste very close to yours, their card lights up red, pulses and your phone vibrates. Tap it to see which artists you share.' },
         { icon:'trendArrow', h: 'Trending rewards what takes off', p: 'It counts the whole community\'s vibes from the last 48 hours. A song that suddenly gets played by lots of people climbs faster than one that has been around for days. You can see it for all of MyVibe or just near you.' },
         { icon:'chat', h: 'Send me songs', p: 'When you post your vibe you can tick “Send me songs” and we let your friends and your tribe know, so they pass you some music. At most once a week.' },
@@ -459,7 +464,9 @@
           { icon:'heart', h:'React', p:'Temazo, Descubrimiento, Meh, No es lo mío or Save.' },
           { icon:'chat', h:'Comment', p:'On any vibe in the feed.' },
           { icon:'search', h:'Search your song', p:'With the iTunes search, right inside the app.' },
-          { icon:'link', h:'Listen on your platform', p:'Every song has “Listen on…” and opens on your music platform. The 30-second previews only play in Signal.' },
+          { icon:'note', h:'Press play', p:'Every vibe has a play button with 30 seconds of the song, courtesy of Apple, and the “Listen on Apple Music” link.' },
+          { icon:'clock', h:'Choose where it starts', p:'When you post your vibe, move the handle on the wave to choose the second it starts at. Your friends hear it from there to the end of the preview.' },
+          { icon:'link', h:'Listen to the full song', p:'Tap “Listen to the full song” and choose where: Apple Music, Spotify, Amazon Music or YouTube.' },
           { icon:'arrowRight', h:'Swipe mode', p:'In “Top vibes hoy” you go through the day\'s vibes one by one. You can also report from there.' },
           { icon:'collapse', h:'Previous vibes', p:'Below today\'s feed you\'ll find yesterday\'s and the day before\'s, collapsed.' },
           { icon:'star', accent:'gold', h:'Your week on MyVibe', p:'Your vibes from the last 7 days, the days you were active, your artist of the week and your streak.' },
@@ -490,12 +497,13 @@
             { icon:'friendAdd', h:'Add a friend', p:'With their full, exact nick, or with the QR code in the ID tab. There is no user list: only people who know your nick can find you.' },
             { icon:'chat', h:'Direct chat', p:'With each friend, one to one.' },
             { icon:'chatDot', h:'Message alerts', p:'A red dot on their avatar when there\'s something new.' },
-            { icon:'note', h:'Send them a song', p:'It goes to their ID → Saved → From your friends.' }
+            { icon:'note', h:'Send them a song', p:'Pick the song and the second it starts at. It goes to their ID → Saved → From your friends, with its play button.' }
           ] }
         ] },
         { key: 'trending', titulo: 'Trending Screen', intro: 'What will you find here? The songs playing the most on MyVibe right now.', grupos: [ { tiles: [
           { icon:'globe', h:'Global mode', p:'The most played across the app: everyone\'s vibes from the last 48 hours.' },
           { icon:'pin', h:'Local mode', p:'Only what\'s playing near you.' },
+          { icon:'note', h:'Listen to the ranking', p:'Every song has its play button with 30 seconds from Apple. While it plays, you see the Apple Music link and “Listen to the full song”.' },
           { icon:'trendArrow', h:'Explosive · Rising · New', p:'Went up a lot and fast / on the right track / just came in.' },
           { icon:'clock', h:'History', p:'How songs have done day by day.' },
           { icon:'rocket', h:'Push the ranking', p:'Posting your vibe every day helps songs climb.', full:true }
@@ -505,7 +513,8 @@
             { icon:'rankup', h:'Rank up', p:'10 ranks, from Mudo to Leyenda. Posting your vibe, using Signal and keeping your streak all add points.' },
             { icon:'camera', h:'Selfie with your song', p:'Photo, song sticker and who you send it to. 18+ only.' },
             { icon:'qr', h:'Share or scan a QR', p:'Show your code or scan someone else\'s to add them instantly. Your code expires after 10 minutes.' },
-            { icon:'link', h:'Favourite platform', p:'Choose where songs open: Spotify, Apple Music, Amazon Music or YouTube. You change it in Settings and it applies across the app.' },
+            { icon:'link', h:'Favourite platform', p:'The one you use to hear full songs: Apple Music, Spotify, Amazon Music or YouTube. It is marked in the “Listen to the full song” menu. You change it in Settings.' },
+            { icon:'refresh', h:'Customise your avatar', p:'Choose hair, colour, glasses and expression. The “Try another face” dice changes the eyes and mouth in one go.' },
             { icon:'star', accent:'gold', h:'VIBE PRO avatars', p:'Exclusive dark neon avatars, by music style.' },
             { icon:'card', accent:'gold', h:'Music Card (PRO)', p:'A card with your rank, your artists and your music style, to share.' }
           ] },
@@ -537,7 +546,8 @@
       ],
       faq: [
         { h: 'How do I sign in?', p: 'You don\'t need an email or a password. Your account is created anonymously when you open the app. The first time you pick your nick and enter your date of birth, because MyVibe is for people aged 16 and over.' },
-        { h: 'Why do only 30 seconds play?', p: 'The 30-second previews come from Apple Music and only play in Signal. To hear the whole song, tap “Listen on…” and it opens on your platform.' },
+        { h: 'Why do only 30 seconds play?', p: 'The 30-second previews come from Apple (iTunes) and play in vibes, Signal, search, your saved songs and the songs you receive, always with the “Listen on Apple Music” link. Whoever posts chooses the second it starts at. To hear the whole song, tap “Listen to the full song” and pick your platform.' },
+        { h: 'How does the Weekly format work?', p: 'Every Monday there is a new theme (for example, “My song of the moment”). You see it on Home after posting your vibe: tap “Hacer el mío” (make mine), choose 1 to 3 songs and a style, and we make an image for your stories. Your friends see your answer and you can change or delete it while the format lasts.' },
         { h: 'Why does the format card have no music?', p: 'MyVibe cannot put other people’s songs in an image or video. The card shows the title and artist as text; when you post it on TikTok or Instagram, you add the song there with that app’s music.' },
         { h: 'Who can see my vibes and profile?', p: 'Your friends and people in your tribes. Nobody can see a list of users or find you by part of your nick: to add you they need your exact nick or your QR code. On the Radar only people nearby see you, if you turn it on.' },
         { h: 'What is minor mode?', p: 'If you are 16 or 17, the app turns it on by itself: no Radar, selfies or streaks, your vibes don\'t show your city and your location isn\'t used. You can also only connect, chat and join tribes with other minors.' },
