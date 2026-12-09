@@ -326,6 +326,8 @@
           { icon:'arrowRight', h:'Modo deslizar', p:'En «Top vibes hoy» pasas los vibes del día de uno en uno. Desde ahí también puedes denunciar.' },
           { icon:'collapse', h:'Vibes anteriores', p:'Debajo del feed de hoy están los de ayer y anteayer, plegados.' },
           { icon:'star', accent:'gold', h:'Tu semana en MyVibe', p:'Tus vibes de los últimos 7 días, los días que has estado activo, tu artista de la semana y tu racha.' },
+          { icon:'star', accent:'gold', h:'Tu año en MyVibe', p:'En diciembre, en Inicio: tus vibes del año, tus artistas, tu canción del año con su play y tu ánimo mes a mes. Al final, una tarjeta para compartir.' },
+          { icon:'music', h:'Lo que suena ahora', p:'Arriba en Inicio: pulsa «¿Qué suena?», elige la canción y, si quieres, cómo te sienta. Tus amigos y tu tribu la ven 24 horas y la pueden escuchar. Puedes cambiarla o quitarla cuando quieras.' },
           { icon:'clock', h:'Hace un mes ponías…', p:'Si hace un mes (o un año) publicaste un vibe, te lo recordamos en Inicio con su play.' },
           { icon:'clock', h:'Diario musical', p:'Tu mes en colores según la música que te pidió el cuerpo cada día. Solo lo ves tú.' },
           { icon:'bell', h:'Recordatorio de las 20:00', p:'Si a las 20:00 (hora de España) aún no has publicado tu vibe de la tarde, te mandamos un aviso.' },
@@ -340,7 +342,7 @@
           { icon:'refresh', h:'Actualizar', p:'Pulsa el icono de radar para buscar de nuevo.' },
           { icon:'clock', h:'Ventana de 30 min', p:'Solo ves a quien ha usado la app en la última media hora.' },
           { icon:'pin', h:'Tu ubicación, tu decisión', p:'Solo se comparte si la aceptas. Al empezar solo te ve quien tiene mucha afinidad musical contigo; puedes cambiar quién te ve y dejar de compartirla en Preferencias.' },
-          { icon:'venn', accent:'red', h:'Tu gemelo musical', p:'Pestaña «Tu gemelo musical»: si participas, cada lunes la persona con el gusto más parecido al tuyo, esté donde esté. Anónima y sin chat. No necesita tu ubicación y también es para 16 y 17 años (solo con gente de tu edad).', full:true },
+          { icon:'venn', accent:'red', h:'Tu gemelo musical', p:'Pestaña «Tu gemelo musical»: si participas, cada lunes la persona con el gusto más parecido al tuyo, esté donde esté. Anónima; si sois mayores y los dos queréis, podéis haceros amigos. No necesita tu ubicación y también es para 16 y 17 años (solo con gente de tu edad).', full:true },
           { icon:'globe', accent:'gold', h:'Distancia: de 5 km a todo el mundo', p:'«Cerca de ti» (5 km) y 50 km, gratis. Desde 100 km, gratis durante la prueba; más adelante podría ser parte de VIBE PRO.', stat:'5 km → todo el mundo', full:true }
         ] } ] },
         { key: 'tribu', titulo: 'Pantalla Tribu', intro: '¿Qué encontrarás aquí? Tus grupos musicales y tu lista de amigos con chat.', grupos: [
@@ -370,6 +372,7 @@
           { nombre:'Perfil', tiles: [
             { icon:'rankup', h:'Sube de rango', p:'10 rangos, de Mudo a Leyenda. Publicar tu vibe, usar Señal y mantener la racha suma puntos.' },
             { icon:'clock', accent:'gold', h:'Tu edad musical', p:'Cuántos años tiene, de media, la música que pones este mes. Puedes compartirlo como imagen.' },
+            { icon:'star', accent:'gold', h:'Cartas de artista', p:'Una carta por cada uno de tus 5 artistas más puestos: cuántos vibes, desde cuándo y tu puesto entre sus fans de MyVibe. Nadie ve quiénes son los demás fans.' },
             { icon:'star', accent:'gold', h:'Tu etiqueta de fan', p:'Si este mes has puesto 3 o más canciones de un artista, eres su «fan fiel». Solo lo ves tú, salvo que lo compartas.' },
             { icon:'camera', h:'Selfie con tu canción', p:'Foto, pegatina con la canción y a quién se la mandas. Solo para mayores de 18.' },
             { icon:'qr', h:'Comparte o escanea QR', p:'Enseña tu código o escanea el de otra persona para añadirla al instante. Tu código caduca a los 10 minutos.' },
@@ -397,6 +400,8 @@
       pro_precio: 'Así podría ser VIBE PRO', pro_precio_sub: '(hoy no se puede comprar: MyVibe es gratis y está en fase de prueba)',
       pro_lista: [
         'Radar desde 100 km: 100, 500 o 1.000 km, o todo el mundo (hoy, gratis para todos)',
+        'Compara con tus amigos: tu mes al lado del de hasta 9 amigos, sin ganadores',
+        'Rachas con amigos: días seguidos publicando los dos (no para menores)',
         'Protector de racha: un escudo al mes por si un día no puedes publicar',
         'Carta musical para compartir, con tu rango, tus artistas y tu estilo',
         'Avatares VIBE PRO de estilo dark neon',
@@ -406,7 +411,7 @@
       faq: [
         { h: '¿Cómo entro en MyVibe?', p: 'No hace falta correo ni contraseña. Al abrir la app se crea tu cuenta de forma anónima. La primera vez eliges tu nick y pones tu fecha de nacimiento, porque MyVibe es para mayores de 16 años.' },
         { h: '¿Por qué solo suenan 30 segundos?', p: 'Los fragmentos de 30 segundos los da Apple (iTunes) y suenan en los vibes, en Señal, en el buscador, en tus guardados y en las canciones que recibes, siempre con el enlace «Escuchar en Apple Music». Quien publica elige desde qué segundo empieza. Para oír la canción entera, toca «Escucharla entera» y elige tu plataforma.' },
-        { h: '¿Qué es «Tu gemelo musical»?', p: 'Está en el Radar. Si decides participar, cada lunes te emparejamos con la persona de MyVibe con el gusto más parecido al tuyo, esté donde esté. Es anónimo: no ves su nick, su foto ni dónde está, y ella tampoco los tuyos. Ves el porcentaje de afinidad, los artistas en común y sus últimas canciones con play. Los menores solo se emparejan con menores. Puedes dejarlo cuando quieras.' },
+        { h: '¿Qué es «Tu gemelo musical»?', p: 'Está en el Radar. Si decides participar, cada lunes te emparejamos con la persona de MyVibe con el gusto más parecido al tuyo, esté donde esté. Es anónimo: no ves su nick, su foto ni dónde está, y ella tampoco los tuyos. Ves el porcentaje de afinidad, los artistas en común y sus últimas canciones con play. Los menores solo se emparejan con menores. Si los dos sois mayores de edad, podéis pulsar «Quiero conocerle»: solo si lo pulsáis los dos os hacéis amigos y veis vuestro nick; si no, nadie se entera. Con menores no existe ese botón. Puedes dejarlo cuando quieras.' },
         { h: '¿Quién puede ver mis vibes y mi perfil?', p: 'Tus amigos y la gente de tus tribus. Nadie puede ver una lista de usuarios ni buscarte por parte del nick: para añadirte tienen que saber tu nick exacto o escanear tu código QR. En el Radar solo te ve quien está cerca, si tú lo activas.' },
         { h: '¿Qué es el modo menor?', p: 'Si tienes 16 o 17 años, la app lo activa sola: no hay Radar de gente cerca, selfies ni rachas (sí puedes tener un gemelo musical, siempre de tu edad), tus vibes no muestran tu ciudad y no se usa tu ubicación. Además, solo puedes conectar, chatear y estar en tribus con otros menores.' },
         { h: '¿Por qué no me llegan las notificaciones?', p: 'Revisa que le has dado permiso de notificaciones a MyVibe en los ajustes de tu móvil, y que están activadas dentro de la app (pestaña ID → Ajustes).' },
@@ -472,6 +477,8 @@
           { icon:'arrowRight', h:'Swipe mode', p:'In “Top vibes hoy” you go through the day\'s vibes one by one. You can also report from there.' },
           { icon:'collapse', h:'Previous vibes', p:'Below today\'s feed you\'ll find yesterday\'s and the day before\'s, collapsed.' },
           { icon:'star', accent:'gold', h:'Your week on MyVibe', p:'Your vibes from the last 7 days, the days you were active, your artist of the week and your streak.' },
+          { icon:'star', accent:'gold', h:'Your year in MyVibe', p:'In December, on Home: your vibes of the year, your artists, your song of the year with its play button and your mood month by month. At the end, a card to share.' },
+          { icon:'music', h:'Now playing', p:'At the top of Home: tap “¿Qué suena?”, pick the song and, if you like, how it makes you feel. Your friends and your tribe see it for 24 hours and can listen to it. You can change or remove it at any time.' },
           { icon:'clock', h:'A month ago you played…', p:'If you posted a vibe a month (or a year) ago, we remind you on Home with its play button.' },
           { icon:'clock', h:'Music diary', p:'Your month in colours, based on the music your body asked for each day. Only you can see it.' },
           { icon:'bell', h:'8 pm reminder', p:'If by 20:00 (Spanish time) you haven\'t posted your afternoon vibe yet, we send you a notice.' },
@@ -486,7 +493,7 @@
           { icon:'refresh', h:'Refresh', p:'Tap the radar icon to search again.' },
           { icon:'clock', h:'30-minute window', p:'You only see people who used the app in the last half hour.' },
           { icon:'pin', h:'Your location, your choice', p:'It is only shared if you accept it. At first only people with high music affinity see you; you can change who sees you and stop sharing it in Preferencias.' },
-          { icon:'venn', accent:'red', h:'Your music twin', p:'“Tu gemelo musical” tab: if you take part, every Monday the person whose taste is closest to yours, wherever they are. Anonymous and with no chat. It does not need your location and is also for 16 and 17-year-olds (only with people your age).', full:true },
+          { icon:'venn', accent:'red', h:'Your music twin', p:'“Tu gemelo musical” tab: if you take part, every Monday the person whose taste is closest to yours, wherever they are. Anonymous; if you are both adults and both want to, you can become friends. It does not need your location and is also for 16 and 17-year-olds (only with people your age).', full:true },
           { icon:'globe', accent:'gold', h:'Distance: from 5 km to the whole world', p:'“Near you” (5 km) and 50 km, free. From 100 km, free during the test phase; later it could be part of VIBE PRO.', stat:'5 km → whole world', full:true }
         ] } ] },
         { key: 'tribu', titulo: 'Tribe Screen', intro: 'What will you find here? Your music groups and your friends list with chat.', grupos: [
@@ -516,6 +523,7 @@
           { nombre:'Profile', tiles: [
             { icon:'rankup', h:'Rank up', p:'10 ranks, from Mudo to Leyenda. Posting your vibe, using Signal and keeping your streak all add points.' },
             { icon:'clock', accent:'gold', h:'Your music age', p:'How old, on average, the music you play this month is. You can share it as an image.' },
+            { icon:'star', accent:'gold', h:'Artist cards', p:'One card for each of your 5 most played artists: how many vibes, since when and your rank among their MyVibe fans. Nobody sees who the other fans are.' },
             { icon:'star', accent:'gold', h:'Your fan label', p:'If you played 3 or more songs by an artist this month, you are their “loyal fan”. Only you see it, unless you share it.' },
             { icon:'camera', h:'Selfie with your song', p:'Photo, song sticker and who you send it to. 18+ only.' },
             { icon:'qr', h:'Share or scan a QR', p:'Show your code or scan someone else\'s to add them instantly. Your code expires after 10 minutes.' },
@@ -543,6 +551,8 @@
       pro_precio: 'What VIBE PRO could be', pro_precio_sub: '(it cannot be bought today: MyVibe is free and in a test phase)',
       pro_lista: [
         'Radar from 100 km: 100, 500 or 1,000 km, or the whole world (free for everyone today)',
+        'Compare with your friends: your month next to up to 9 friends, no winners',
+        'Streaks with friends: days in a row you both post (not for minors)',
         'Streak protector: one shield a month in case you can\'t post one day',
         'Music card to share, with your rank, your artists and your style',
         'Dark neon VIBE PRO avatars',
@@ -552,7 +562,7 @@
       faq: [
         { h: 'How do I sign in?', p: 'You don\'t need an email or a password. Your account is created anonymously when you open the app. The first time you pick your nick and enter your date of birth, because MyVibe is for people aged 16 and over.' },
         { h: 'Why do only 30 seconds play?', p: 'The 30-second previews come from Apple (iTunes) and play in vibes, Signal, search, your saved songs and the songs you receive, always with the “Listen on Apple Music” link. Whoever posts chooses the second it starts at. To hear the whole song, tap “Listen to the full song” and pick your platform.' },
-        { h: 'What is “Your music twin”?', p: 'It is in Radar. If you choose to take part, every Monday we pair you with the MyVibe person whose taste is closest to yours, wherever they are. It is anonymous: you don’t see their nick, photo or location, and they don’t see yours. You see the affinity percentage, the artists you share and their latest songs with a play button. Minors are only paired with minors. You can stop whenever you like.' },
+        { h: 'What is “Your music twin”?', p: 'It is in Radar. If you choose to take part, every Monday we pair you with the MyVibe person whose taste is closest to yours, wherever they are. It is anonymous: you don’t see their nick, photo or location, and they don’t see yours. You see the affinity percentage, the artists you share and their latest songs with a play button. Minors are only paired with minors. If you are both adults, you can tap “I want to meet them”: only if you both tap it do you become friends and see each other’s nick; otherwise nobody knows. There is no such button for minors. You can stop whenever you like.' },
         { h: 'Who can see my vibes and profile?', p: 'Your friends and people in your tribes. Nobody can see a list of users or find you by part of your nick: to add you they need your exact nick or your QR code. On the Radar only people nearby see you, if you turn it on.' },
         { h: 'What is minor mode?', p: 'If you are 16 or 17, the app turns it on by itself: no nearby Radar, selfies or streaks (you can have a music twin, always your age), your vibes don\'t show your city and your location isn\'t used. You can also only connect, chat and join tribes with other minors.' },
         { h: "Why aren't notifications arriving?", p: 'Check that MyVibe has notification permission in your phone settings, and that they\'re enabled inside the app (ID tab → Settings).' },
