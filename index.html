@@ -24,6 +24,9 @@
     section { padding: 40px 24px; max-width: 640px; margin: 0 auto; }
     section h3 { color: #A78BFA; font-size: 18px; font-weight: 700; margin-bottom: 20px; padding-bottom: 8px; border-bottom: 1px solid #1E1E2E; display: flex; align-items: center; gap: 8px; }
     .item { display: flex; gap: 14px; margin-bottom: 20px; align-items: flex-start; }
+    svg.ico-mv { filter: drop-shadow(0 0 3px rgba(167,139,250,.55)); }
+    .item .icon, .potente-card .p-icono, .pantalla-header .p-ico, .tile .ticon { background: radial-gradient(120% 120% at 30% 20%, rgba(167,139,250,.18), rgba(10,10,15,0) 70%), #0E0E16 !important; box-shadow: inset 0 0 0 1px rgba(167,139,250,.28), 0 0 14px rgba(124,58,237,.16); }
+    .item .icon { border-radius: 12px; }
     .item .icon { width: 40px; height: 40px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; }
     .item .texto h4 { font-size: 14px; font-weight: 700; margin-bottom: 4px; }
     .item .texto p { font-size: 13px; color: #AAA; line-height: 1.6; }
@@ -259,9 +262,71 @@
     check: '<path d="M20 6L9 17l-5-5" stroke="#FFD700" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>',
     camera: '<rect x="3" y="7" width="18" height="13" rx="2" stroke="currentColor" stroke-width="1.8" fill="none"/><path d="M8 7l1.5-2.5h5L16 7" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="13.5" r="3.2" stroke="currentColor" stroke-width="1.8" fill="none"/>'
   };
+
+  // ============ ICONOS NUEVOS (10/12/2026, los mismos que la app; aprobados por Mario) ============
+  // Línea fina con degradado y brillo neón. Viewbox 32. Degradados en userSpaceOnUse (también pintan líneas rectas).
+  const DEG_MV = { mv:['#C4B5FD','#7C3AED',0,0,32,32], verde:['#A78BFA','#00FF66',0,0,32,32], fuego:['#FF8C00','#FFD700',0,32,0,0], rosa:['#F472B6','#A78BFA',0,0,32,32], turq:['#22D3EE','#A78BFA',0,0,32,32], oro:['#FFD700','#FF8C00',0,0,32,32], rojo:['#FF6B6B','#F472B6',0,0,32,32] };
+  (function () {
+    const defs = Object.keys(DEG_MV).map(k => { const g = DEG_MV[k]; return '<linearGradient id="mvg-' + k + '" x1="' + g[2] + '" y1="' + g[3] + '" x2="' + g[4] + '" y2="' + g[5] + '" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="' + g[0] + '"/><stop offset="1" stop-color="' + g[1] + '"/></linearGradient>'; }).join('');
+    const pon = () => { const d = document.createElement('div'); d.setAttribute('aria-hidden', 'true'); d.style.cssText = 'position:absolute;width:0;height:0;overflow:hidden'; d.innerHTML = '<svg width="0" height="0"><defs>' + defs + '</defs></svg>'; document.body.prepend(d); };
+    if (document.body) pon(); else document.addEventListener('DOMContentLoaded', pon);
+  })();
+  // [degradado principal, secundario, trazos]; los trazos con "*" delante usan el secundario.
+  const ICON_MV = {
+    note:       ['mv', null, ['M12 24V8l14-3v15', 'M12 12l14-3', 'c9,24,3', 'c23,21,3']],
+    music:      ['verde', null, ['M4 16h4l3-7 4 14 4-10 3 6h6', 'c27,9,2']],
+    pulse:      ['verde', null, ['M4 16h4l3-7 4 14 4-10 3 6h6', 'c27,9,2']],
+    anio:       ['mv', 'verde', ['r5,7,22,20,4', 'M5 13h22M11 4v5M21 4v5', '*M12 22l3-5 2 3 3-4']],
+    cartas:     ['rosa', null, ['R9,5,15,21,3,8,16,16', 'R6,7,15,21,3,-8,14,17', 'M12 20v-7l5-1v6', 'c11,20,1.6', 'c16,18,1.6']],
+    compara:    ['turq', null, ['M6 26V15M12 26V9M18 26v-8M24 26V12', 'M4 26h24']],
+    racha:      ['fuego', null, ['M16 28c5 0 8-3.4 8-8 0-5-4-7-5-12-2 2-3 4-3 6-1.5-1-2.5-2.5-2.8-4.5C10 12 8 15.5 8 20c0 4.6 3 8 8 8z', 'M16 28c-2 0-3.5-1.5-3.5-3.5 0-2 1.5-3 3.5-5 2 2 3.5 3 3.5 5S18 28 16 28z']],
+    venn:       ['rosa', 'verde', ['c12,16,7', 'c20,16,7', '*M16 11.5v9']],
+    heart:      ['verde', null, ['M16 27s-9-5.5-9-12a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 6.5-9 12-9 12z', 'M11 16h3l1.5-3 2 6 1.5-3h2']],
+    camera:     ['mv', 'verde', ['r4,9,24,17,4', 'M11 9l2-3h6l2 3', 'c16,17.5,4.5', '*M24 13h.01']],
+    senal:      ['turq', null, ['c16,16,3', 'M9.5 9.5a9 9 0 0 0 0 13M22.5 9.5a9 9 0 0 1 0 13M5.5 5.5a15 15 0 0 0 0 21M26.5 5.5a15 15 0 0 1 0 21']],
+    radarIcon:  ['verde', null, ['c16,16,11', 'c16,16,6', 'M16 16l7-7', 'f21,19,1.5']],
+    tribuIcon:  ['mv', null, ['c11,12,4', 'c22,12,3', 'M4 26c0-4 3-7 7-7s7 3 7 7M19 20c4 0 9 1.5 9 6']],
+    trendArrow: ['fuego', null, ['M4 24l8-8 5 5 11-11', 'M21 10h7v7']],
+    bell:       ['mv', null, ['M9 14a7 7 0 0 1 14 0v5l2.5 4h-19L9 19z', 'M13.5 26a2.5 2.5 0 0 0 5 0']],
+    lock:       ['oro', null, ['r7,14,18,13,3', 'M11 14v-3a5 5 0 0 1 10 0v3', 'f16,20.5,1.5']],
+    globe:      ['turq', null, ['c16,16,11', 'M5 16h22M16 5c3.5 3 5 7 5 11s-1.5 8-5 11c-3.5-3-5-7-5-11s1.5-8 5-11z']],
+    pin:        ['oro', null, ['M16 28s-8-7.5-8-14a8 8 0 0 1 16 0c0 6.5-8 14-8 14z', 'c16,14,3']],
+    star:       ['oro', null, ['M16 4l3.6 7.4 8.1 1.2-5.9 5.7 1.4 8.1L16 22.6l-7.2 3.8 1.4-8.1-5.9-5.7 8.1-1.2z']],
+    gift:       ['oro', null, ['r5,12,22,6,2', 'M7 18v8h18v-8M16 12v14', 'M16 12c-2-4-7-5-7-2s4 2 7 2zM16 12c2-4 7-5 7-2s-4 2-7 2z']],
+    chat:       ['mv', null, ['M6 6h20a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H13l-6 5v-5H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z']],
+    friendAdd:  ['mv', 'verde', ['c13,11,5', 'M4 27c0-5 4-8 9-8s9 3 9 8', '*M25 9v8M21 13h8']],
+    search:     ['mv', null, ['c14,14,8', 'M20 20l7 7']],
+    refresh:    ['verde', null, ['M26 6v7h-7', 'M25.5 13A10 10 0 1 0 26 19']],
+    key:        ['oro', null, ['c11,21,5', 'M15 17l11-11M22 10l3 3M19 13l2 2']],
+    clock:      ['mv', null, ['c16,16,11', 'M16 10v6l4 3']],
+    card:       ['rosa', null, ['r4,7,24,18,4', 'M4 12h24', 'M8 18h8']],
+    house:      ['mv', null, ['M5 15l11-9 11 9', 'M8 13v13h6v-7h4v7h6V13']],
+    escudo:     ['rosa', 'verde', ['M16 4l10 4v7c0 6.5-4.3 11-10 13-5.7-2-10-6.5-10-13V8z', '*M12 16l3 3 5-6']]
+  };
+  const COLOR_A_DEG = { '#FFD700': 'oro', '#FF6B6B': 'rojo', '#00FF66': 'verde', '#22D3EE': 'turq' };
+  function trazoMV(t, url) {
+    const a = 'stroke="' + url + '" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"';
+    const n = t.slice(1).split(',').map(Number);
+    if (t[0] === 'c') return '<circle cx="' + n[0] + '" cy="' + n[1] + '" r="' + n[2] + '" ' + a + '/>';
+    if (t[0] === 'f') return '<circle cx="' + n[0] + '" cy="' + n[1] + '" r="' + n[2] + '" fill="' + url + '"/>';
+    if (t[0] === 'r') return '<rect x="' + n[0] + '" y="' + n[1] + '" width="' + n[2] + '" height="' + n[3] + '" rx="' + n[4] + '" ' + a + '/>';
+    if (t[0] === 'R') return '<rect x="' + n[0] + '" y="' + n[1] + '" width="' + n[2] + '" height="' + n[3] + '" rx="' + n[4] + '" transform="rotate(' + n[5] + ' ' + n[6] + ' ' + n[7] + ')" ' + a + '/>';
+    const ancho = /h.01/.test(t) ? '3' : '2';
+    return '<path d="' + t + '" ' + a.replace('stroke-width="2"', 'stroke-width="' + ancho + '"') + '/>';
+  }
   function I(name, color, size) {
     size = size || 14;
-    return `<svg width="${size}" height="${size}" viewBox="0 0 24 24">${(ICON_DEFS[name] || '').split('currentColor').join(color)}</svg>`;
+    const nv = ICON_MV[name];
+    // Morado = color por defecto: cada icono lleva su propio degradado (como en la app). Otro color (oro, rojo...) manda.
+    const deg = (color === '#A78BFA' || !COLOR_A_DEG[color]) ? null : COLOR_A_DEG[color];
+    if (nv) {
+      const u1 = 'url(#mvg-' + (deg || nv[0]) + ')', u2 = 'url(#mvg-' + (deg || nv[1] || nv[0]) + ')';
+      return '<svg class="ico-mv" width="' + size + '" height="' + size + '" viewBox="0 0 32 32" fill="none">' + nv[2].map(t => t[0] === '*' ? trazoMV(t.slice(1), u2) : trazoMV(t, u1)).join('') + '</svg>';
+    }
+    if (name === 'check') return `<svg width="${size}" height="${size}" viewBox="0 0 24 24">${ICON_DEFS.check}</svg>`;
+    // Resto de iconos antiguos: mismo dibujo, pero con degradado y brillo.
+    const u = 'url(#mvg-' + (deg || 'mv') + ')';
+    return '<svg class="ico-mv" width="' + size + '" height="' + size + '" viewBox="0 0 24 24">' + (ICON_DEFS[name] || '').split('currentColor').join(u) + '</svg>';
   }
   const HEADER_ICONS = {
     inicio: I('note', '#A78BFA', 19),
@@ -269,7 +334,7 @@
     radar: I('radarIcon', '#A78BFA', 19),
     tribu: I('tribuIcon', '#A78BFA', 20),
     trending: I('trendArrow', '#A78BFA', 19),
-    id: '<svg width="19" height="19" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2M12 11a4 4 0 100-8 4 4 0 000 8z" stroke="#A78BFA" stroke-width="2" fill="none" stroke-linecap="round"/></svg>'
+    id: '<svg class="ico-mv" width="20" height="20" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="11" r="5" stroke="url(#mvg-verde)" stroke-width="2"/><path d="M6 27c0-5.5 4.5-9 10-9s10 3.5 10 9" stroke="url(#mvg-verde)" stroke-width="2" stroke-linecap="round"/></svg>'
   };
 
   // ============ CONTENIDO (ES / EN) ============
@@ -326,7 +391,7 @@
           { icon:'arrowRight', h:'Modo deslizar', p:'En «Top vibes hoy» pasas los vibes del día de uno en uno. Desde ahí también puedes denunciar.' },
           { icon:'collapse', h:'Vibes anteriores', p:'Debajo del feed de hoy están los de ayer y anteayer, plegados.' },
           { icon:'star', accent:'gold', h:'Tu semana en MyVibe', p:'Tus vibes de los últimos 7 días, los días que has estado activo, tu artista de la semana y tu racha.' },
-          { icon:'star', accent:'gold', h:'Tu año en MyVibe', p:'En diciembre, en Inicio: tus vibes del año, tus artistas, tu canción del año con su play y tu ánimo mes a mes. Al final, una tarjeta para compartir.' },
+          { icon:'anio', accent:'gold', h:'Tu año en MyVibe', p:'En diciembre, en Inicio: tus vibes del año, tus artistas, tu canción del año con su play y tu ánimo mes a mes. Al final, una tarjeta para compartir.' },
           { icon:'music', h:'Lo que suena ahora', p:'Arriba en Inicio: pulsa «¿Qué suena?», elige la canción y, si quieres, cómo te sienta. Tus amigos y tu tribu la ven 24 horas y la pueden escuchar. Puedes cambiarla o quitarla cuando quieras.' },
           { icon:'clock', h:'Hace un mes ponías…', p:'Si hace un mes (o un año) publicaste un vibe, te lo recordamos en Inicio con su play.' },
           { icon:'clock', h:'Diario musical', p:'Tu mes en colores según la música que te pidió el cuerpo cada día. Solo lo ves tú.' },
@@ -372,7 +437,7 @@
           { nombre:'Perfil', tiles: [
             { icon:'rankup', h:'Sube de rango', p:'10 rangos, de Mudo a Leyenda. Publicar tu vibe, usar Señal y mantener la racha suma puntos.' },
             { icon:'clock', accent:'gold', h:'Tu edad musical', p:'Cuántos años tiene, de media, la música que pones este mes. Puedes compartirlo como imagen.' },
-            { icon:'star', accent:'gold', h:'Cartas de artista', p:'Una carta por cada uno de tus 5 artistas más puestos: cuántos vibes, desde cuándo y tu puesto entre sus fans de MyVibe. Nadie ve quiénes son los demás fans.' },
+            { icon:'cartas', h:'Cartas de artista', p:'Una carta por cada uno de tus 5 artistas más puestos: cuántos vibes, desde cuándo y tu puesto entre sus fans de MyVibe. Nadie ve quiénes son los demás fans.' },
             { icon:'star', accent:'gold', h:'Tu etiqueta de fan', p:'Si este mes has puesto 3 o más canciones de un artista, eres su «fan fiel». Solo lo ves tú, salvo que lo compartas.' },
             { icon:'camera', h:'Selfie con tu canción', p:'Foto, pegatina con la canción y a quién se la mandas. Solo para mayores de 18.' },
             { icon:'qr', h:'Comparte o escanea QR', p:'Enseña tu código o escanea el de otra persona para añadirla al instante. Tu código caduca a los 10 minutos.' },
@@ -477,7 +542,7 @@
           { icon:'arrowRight', h:'Swipe mode', p:'In “Top vibes hoy” you go through the day\'s vibes one by one. You can also report from there.' },
           { icon:'collapse', h:'Previous vibes', p:'Below today\'s feed you\'ll find yesterday\'s and the day before\'s, collapsed.' },
           { icon:'star', accent:'gold', h:'Your week on MyVibe', p:'Your vibes from the last 7 days, the days you were active, your artist of the week and your streak.' },
-          { icon:'star', accent:'gold', h:'Your year in MyVibe', p:'In December, on Home: your vibes of the year, your artists, your song of the year with its play button and your mood month by month. At the end, a card to share.' },
+          { icon:'anio', accent:'gold', h:'Your year in MyVibe', p:'In December, on Home: your vibes of the year, your artists, your song of the year with its play button and your mood month by month. At the end, a card to share.' },
           { icon:'music', h:'Now playing', p:'At the top of Home: tap “¿Qué suena?”, pick the song and, if you like, how it makes you feel. Your friends and your tribe see it for 24 hours and can listen to it. You can change or remove it at any time.' },
           { icon:'clock', h:'A month ago you played…', p:'If you posted a vibe a month (or a year) ago, we remind you on Home with its play button.' },
           { icon:'clock', h:'Music diary', p:'Your month in colours, based on the music your body asked for each day. Only you can see it.' },
@@ -523,7 +588,7 @@
           { nombre:'Profile', tiles: [
             { icon:'rankup', h:'Rank up', p:'10 ranks, from Mudo to Leyenda. Posting your vibe, using Signal and keeping your streak all add points.' },
             { icon:'clock', accent:'gold', h:'Your music age', p:'How old, on average, the music you play this month is. You can share it as an image.' },
-            { icon:'star', accent:'gold', h:'Artist cards', p:'One card for each of your 5 most played artists: how many vibes, since when and your rank among their MyVibe fans. Nobody sees who the other fans are.' },
+            { icon:'cartas', h:'Artist cards', p:'One card for each of your 5 most played artists: how many vibes, since when and your rank among their MyVibe fans. Nobody sees who the other fans are.' },
             { icon:'star', accent:'gold', h:'Your fan label', p:'If you played 3 or more songs by an artist this month, you are their “loyal fan”. Only you see it, unless you share it.' },
             { icon:'camera', h:'Selfie with your song', p:'Photo, song sticker and who you send it to. 18+ only.' },
             { icon:'qr', h:'Share or scan a QR', p:'Show your code or scan someone else\'s to add them instantly. Your code expires after 10 minutes.' },
