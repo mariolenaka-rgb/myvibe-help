@@ -284,7 +284,7 @@
     heart:      ['verde', null, ['M16 27s-9-5.5-9-12a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 6.5-9 12-9 12z', 'M11 16h3l1.5-3 2 6 1.5-3h2']],
     camera:     ['mv', 'verde', ['r4,9,24,17,4', 'M11 9l2-3h6l2 3', 'c16,17.5,4.5', '*M24 13h.01']],
     senal:      ['turq', null, ['c16,16,3', 'M9.5 9.5a9 9 0 0 0 0 13M22.5 9.5a9 9 0 0 1 0 13M5.5 5.5a15 15 0 0 0 0 21M26.5 5.5a15 15 0 0 1 0 21']],
-    radarIcon:  ['verde', null, ['c16,16,11', 'c16,16,6', 'M16 16l7-7', 'f21,19,1.5']],
+    radarIcon:  ['mv', null, ['o16,16,7.2', 'f16,16,4', 'M16 16V6.4M16 16l8.67-5.43M16 16l9.72 3.24M16 16L8.27 24.89M16 16L6.34 13.83', 'c16,4,2.4', 'c26.7,9.3,2.4', 'c28,20,2.4', 'c6.7,26.7,2.4', 'c4,13.3,2.4']],
     tribuIcon:  ['mv', null, ['c11,12,4', 'c22,12,3', 'M4 26c0-4 3-7 7-7s7 3 7 7M19 20c4 0 9 1.5 9 6']],
     trendArrow: ['fuego', null, ['M4 24l8-8 5 5 11-11', 'M21 10h7v7']],
     bell:       ['mv', null, ['M9 14a7 7 0 0 1 14 0v5l2.5 4h-19L9 19z', 'M13.5 26a2.5 2.5 0 0 0 5 0']],
@@ -308,6 +308,7 @@
     const a = 'stroke="' + url + '" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"';
     const n = t.slice(1).split(',').map(Number);
     if (t[0] === 'c') return '<circle cx="' + n[0] + '" cy="' + n[1] + '" r="' + n[2] + '" ' + a + '/>';
+    if (t[0] === 'o') return '<circle cx="' + n[0] + '" cy="' + n[1] + '" r="' + n[2] + '" opacity="0.4" ' + a + '/>';
     if (t[0] === 'f') return '<circle cx="' + n[0] + '" cy="' + n[1] + '" r="' + n[2] + '" fill="' + url + '"/>';
     if (t[0] === 'r') return '<rect x="' + n[0] + '" y="' + n[1] + '" width="' + n[2] + '" height="' + n[3] + '" rx="' + n[4] + '" ' + a + '/>';
     if (t[0] === 'R') return '<rect x="' + n[0] + '" y="' + n[1] + '" width="' + n[2] + '" height="' + n[3] + '" rx="' + n[4] + '" transform="rotate(' + n[5] + ' ' + n[6] + ' ' + n[7] + ')" ' + a + '/>';
